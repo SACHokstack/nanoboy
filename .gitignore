@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+
+# Runtime state
+sessions/
+memory/
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS
+.DS_Store

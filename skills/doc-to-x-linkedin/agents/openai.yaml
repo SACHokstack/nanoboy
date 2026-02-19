@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doc to X + LinkedIn"
+  short_description: "Draft and post to X and LinkedIn from docs"
+  default_prompt: "Use the user's document to draft X and LinkedIn posts, then create drafts or publish with approval."
